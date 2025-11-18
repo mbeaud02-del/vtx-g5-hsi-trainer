@@ -1,0 +1,1 @@
+// Paste the entire JS from the original <script> block here
